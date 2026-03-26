@@ -1,1 +1,2 @@
-# machine_learning_cswk_2
+# Machine Learning Coursework 2
+# Jia Er Tee K24031194
